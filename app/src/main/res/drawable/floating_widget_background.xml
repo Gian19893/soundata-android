@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- res/drawable/floating_widget_background.xml -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+
+    <!-- Colore di sfondo -->
+    <solid android:color="#DDDDDD" />
+
+    <!-- Angoli estremamente arrotondati per simulare un cerchio -->
+    <corners android:radius="999dp" />
+
+    <!-- Padding interno -->
+    <padding
+        android:left="8dp"
+        android:top="8dp"
+        android:right="8dp"
+        android:bottom="8dp" />
+</shape>
